@@ -133,6 +133,8 @@ macOS asks whether JustBeLocal may find devices on your local network, and Windo
 
 You can also rename and delete on the computer: right-click a notebook or a page. The phone does the same within seconds if JustBeLocal is open there on the same Wi-Fi, otherwise the next time it is.
 
+**Close** in the bar on the left closes your notes, and the passphrase is needed again. **Delete these notes…**, on the first screen and in **Settings**, removes every copy of them from the computer. The phone keeps its notes, and sends them again while it is connected: use **Phone**, **Forget phone** first if you do not want that.
+
 If the phone does not find a Linux computer, a firewall may be the reason. Allow port **47474**, TCP and UDP, from your own network only. With `ufw`, and your own network range in place of the example:
 
 ```
@@ -152,9 +154,8 @@ Guest Wi-Fi often keeps devices apart, and sync cannot work there.
 
 With an **Epson inkjet printer** on Linux or macOS you can print paper that the pen reads. It was measured with one printer, an L3270, and one pen, a LAMY safari ncode, which reads it nearly as well as a bought notebook. Other printers are untested.
 
-1. Download NeoLAB's free [Ncode PDFs](https://neolab.net/en/customer/ncode-pdf) into the folder `PenVault/paper` in your home folder.
-2. Open JustBeLocal, choose **Print** and click a design. You see every sheet before it is printed.
-3. Choose how much, and click **Print**. Let the ink dry for a minute.
+1. Open JustBeLocal, choose **Print** and click a design. There are 15: lined, grid, dots, music, meeting minutes and more. You see every sheet before it is printed.
+2. Choose how much, and click **Print**. Let the ink dry for a minute.
 
 **Write on your own document.** You can print a PDF, a JPEG or a PNG on such paper, for example the first page of a newspaper. What you write on it appears on the original page in your notes, in its own colours and without the dots, ready to export or send.
 
@@ -162,9 +163,9 @@ With an **Epson inkjet printer** on Linux or macOS you can print paper that the 
 2. Look at the preview, and click **Print**. The paper shows the document in light grey, because the pen must see the dots through the ink.
 3. Open the app on your phone in the same Wi-Fi, so that it knows the page, and write.
 
-JustBeLocal keeps a copy of each document in `~/PenVault/documents`, which is not encrypted. **Remove from this list** deletes it. Documents use the dots of NeoLAB's `plain.pdf`, which has 50 different pages. After that, the oldest ones are used again.
+JustBeLocal keeps a copy of each document in `~/PenVault/documents`, which is not encrypted. **Remove from this list** deletes it. The paper for documents has 50 different pages. After that, the oldest ones are used again.
 
-Do not print the PDFs with another program on an inkjet printer: the pen could not read those sheets in our tests. NeoLAB recommends a colour laser printer for that.
+NeoLAB also offers the designs as [PDFs](https://neolab.net/en/customer/ncode-pdf). Do not print those with another program on an inkjet printer: the pen could not read those sheets in our tests. NeoLAB recommends a colour laser printer for that. Other Ncode PDFs appear in **Print** when you put them into the folder `PenVault/paper` in your home folder.
 
 Each PDF has 50 different pages. When you print a page a second time, choose **New copy** for it on the phone before you write on the new sheet. Otherwise both sheets end up on one page.
 
@@ -211,6 +212,8 @@ Files you export from the viewer, or send or save from the phone, are not encryp
 ## Licence
 
 JustBeLocal is free software under the [GNU General Public License, version 3](LICENSE), without any warranty. To get the source code of a version, [open an issue](https://github.com/plpetkov-tech/JustBeLocal-releases/issues).
+
+The paper designs in **Print** are made by NeoLAB, remain its property and are used with its permission. They are not covered by the licence of JustBeLocal.
 
 The pen protocol was ported to Kotlin from [NeoLAB's published SDKs](https://github.com/NeoSmartpen), Copyright (c) NeoLAB Convergence Inc., GPL-3.0. The passphrase word list is the [EFF large word list](https://www.eff.org/dice), CC BY 3.0 US. Handwriting is read with [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT) and the model [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) (Apache-2.0).
 
