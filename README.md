@@ -2,18 +2,18 @@
 
 Handwritten notes from a Neo smartpen, on your own phone and computer and nowhere else. No account, no cloud.
 
-**[Download the newest version](https://github.com/plpetkov-tech/JustBeLocal-releases/releases/latest)** for Android, Linux, macOS and Windows.
+**[Download the newest version](https://github.com/plpetkov-tech/JustBeLocal-releases/releases/latest)** for Android and Linux. For macOS and Windows, take [version 0.2.1](https://github.com/plpetkov-tech/JustBeLocal-releases/releases/tag/v0.2.1): the pen works there only with the phone, and the next version follows later.
 
 ![The phone app: notebooks, a printed page with notes on it, and copying to a computer](pictures/phone.png)
 
-You write on Ncode paper. The phone receives the ink over Bluetooth, keeps it encrypted, and sends an encrypted copy to your computer over your own Wi-Fi. On both you can rename, export and send pages, and turn handwriting into text without internet.
+You write on Ncode paper. Your phone or your computer receives the ink over Bluetooth and keeps it encrypted. If you use both, they share the same notes over your own Wi-Fi. On either you can rename, export and send pages, and turn handwriting into text without internet.
 
 ## Contents
 
 - [What you need](#what-you-need)
 - [Start in ten minutes](#start-in-ten-minutes)
 - [Install](#install): [phone](#phone), [Linux](#linux), [macOS](#macos), [Windows](#windows), [updates](#updates)
-- [Use it](#use-it): [write](#write), [send pages](#send-or-save-pages), [handwriting to text](#handwriting-to-text), [Wi-Fi sync](#wi-fi-sync), [print paper](#paper-for-the-pen)
+- [Use it](#use-it): [write](#write), [one pen, two devices](#one-pen-phone-and-computer), [send pages](#send-or-save-pages), [handwriting to text](#handwriting-to-text), [Wi-Fi sync](#wi-fi-sync), [print paper](#paper-for-the-pen)
 - [When something does not work](#when-something-does-not-work)
 - [What it protects, and what it does not](#what-it-protects-and-what-it-does-not)
 
@@ -22,19 +22,28 @@ You write on Ncode paper. The phone receives the ink over Bluetooth, keeps it en
 | | |
 |---|---|
 | Pen | **LAMY safari all black ncode** (`NWP-F80`). Tested. Other Neo smartpens that use protocol 2 over Bluetooth LE may work, but nobody has tried them |
-| Phone | Android 12 or later, `arm64` |
-| Computer, optional | x86_64 Linux with `bubblewrap`, a Mac with Apple silicon and macOS 11 or later, or x86_64 Windows 10 or 11 |
+| A phone, a computer, or both | Android 12 or later, `arm64`. x86_64 Linux with `bubblewrap`, a Mac with Apple silicon and macOS 11 or later, or x86_64 Windows 10 or 11. For the pen, the computer needs Bluetooth 4.0 or newer; a USB adapter is enough |
 | Paper | A notebook with Ncode dots, or [paper that you print](#paper-for-the-pen) |
 
 Tested with the real pen on a Pixel 9 and on Linux. The macOS and Windows versions pass their tests on GitHub's machines, but **nobody has used them on a real computer yet**.
 
 ## Start in ten minutes
 
+**With a phone**
+
 1. [Install the app on the phone](#phone), open it, choose **Create new** and set a passphrase. **If you lose both the phone and the passphrase, nobody can recover your notes.**
 2. If your pen is connected to another app, disconnect it there first. Then turn the pen on.
 3. Choose **Pen**, then **Find pen**, and pick yours. The LAMY pen does not encrypt its connection, so the app asks once. Choose **Allow for this pen**.
 4. Write on your notebook. The ink appears on the phone while you write.
-5. [Install the computer app](#install) and [connect the phone](#wi-fi-sync).
+5. If you want your notes on a computer too, [install the computer app](#install) and [connect the phone](#wi-fi-sync).
+
+**With a computer and no phone**
+
+1. [Install the computer app](#install), open it, choose **With this computer** and set a passphrase. **If you lose the passphrase, nobody can recover your notes.**
+2. If your pen is connected to a phone or another app, disconnect it there first. Then turn the pen on.
+3. Choose **Pen** and click yours in the list. If the pen has a password, the app asks for it once.
+4. Write on your notebook. The ink appears while you write, and **Notes** follows you to the page that you write on.
+5. Your notes are now on one disk only. Open **Settings**, **Keep a second copy in…** and choose a folder on a USB stick or another disk.
 
 ## Install
 
@@ -96,12 +105,24 @@ Every new version must carry the signature of the release key. Otherwise it is n
 
 ### Write
 
-- **The phone need not be near.** The pen keeps what you write and hands it over the next time it connects.
-- **Remove from pen after saving**, under **Pen**, empties the pen. It removes a page only after the phone has saved it and read it back.
+- **Nothing need be near.** The pen keeps what you write and hands it over the next time it connects.
+- **The pen keeps its pages until you say yes.** When it is half full, JustBeLocal asks whether to empty it. It then removes only pages that the phone or the computer has saved and read back. **Not now** asks again the next day. What you write while the pen is connected goes straight to the device, and the pen keeps no copy of it.
+- **Empty the pen by itself**, under **Pen**, does it without asking. It is off until you turn it on. On Windows the pen cannot be emptied yet, because nobody has tried it there with a real pen.
+- **Do you keep separate notes on two devices?** Copy from the pen to both before you empty it.
 - **Colours and line widths:** tap a colour or a width on the card that came with your notebook, then write.
 - **Rename and delete:** on the phone, open the menu beside a notebook or in a page. On the computer, right-click a notebook or a page.
 
 ![The computer app](pictures/computer.png)
+
+### One pen, phone and computer
+
+After you have [connected the phone](#wi-fi-sync), you can use the pen with either of them, and everything lands in the same notes.
+
+- **The pen talks to one device at a time.** The first one that finds it gets it. The phone looks for it while JustBeLocal is open there, the computer while your notes are open.
+- **Use it here**, on the phone, takes the pen over when the computer has it.
+- **What you write at the computer waits there, encrypted, until the phone has it.** That takes seconds if JustBeLocal is open on the phone in the same Wi-Fi. Without the phone near, it waits as long as needed, and the window says how much waits.
+- **The phone needs version 0.3.0 too.** With an older one, the computer shows your notes but takes no ink for them.
+- **No phone any more?** **Make notes on this computer** begins with everything that the computer has, also with what still waited for the phone. From then on these are notes of their own.
 
 ### Send or save pages
 
@@ -175,7 +196,7 @@ Each PDF has 50 different pages. When you print a page a second time, choose **N
 
 | What you see | What helps |
 |---|---|
-| The pen is not found | Turn it off and on. Disconnect it in other apps, also in Neo Studio, because it talks to one app at a time |
+| The pen is not found | Turn it off and on. Disconnect it in other apps and on your other device, also in Neo Studio, because it talks to one app at a time |
 | The pen's light is red | Its battery is at 20% or less. Charge it |
 | Nothing appears while you write | The paper needs Ncode dots. Paper from another program or printer may be unreadable for the pen |
 | The phone does not find the computer | Both must be in the same Wi-Fi, not a guest network. See the firewall commands under [Wi-Fi sync](#wi-fi-sync) |
