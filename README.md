@@ -37,7 +37,7 @@ You write on Ncode paper. Your phone or your computer receives the ink over Blue
 | Same notes, pen on either device | yes, new | yes, new | yes, new | not yet |
 | Print paper for the pen | no | yes | yes | no |
 
-**What has been tried with real devices:** the pen with a Pixel 9, and the pen with a Linux laptop: writing live, fetching stored pages, connecting again and emptying the pen. **Using one pen in turns with a phone and a computer for the same notes** passes its tests with a simulated pen and phone, but nobody has done it with real ones yet. The macOS version passes its tests on a Mac with an M1 chip, but **nobody has connected a real pen to a Mac yet**. The Windows version passes its tests on GitHub's machines, and nobody has used it on a real computer yet.
+**What has been tried with real devices:** the pen with a Pixel 9, and the pen with a Linux laptop: writing live, fetching stored pages, connecting again and emptying the pen. **Using one pen in turns with a phone and a computer for the same notes** passes its tests with a simulated pen and phone, but nobody has done it with real ones yet. The macOS version is in use on a Mac with an M1 chip, with notes from the phone. **Connecting the pen straight to a Mac** passes its tests there, but nobody has done it with a real pen yet. The Windows version passes its tests on GitHub's machines, and nobody has used it on a real computer yet.
 
 ## Where your notes live
 
