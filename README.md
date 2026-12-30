@@ -2,7 +2,7 @@
 
 Handwritten notes from a Neo smartpen, on your own phone and computer and nowhere else. No account, no cloud.
 
-**[Download the newest version](https://github.com/plpetkov-tech/JustBeLocal-releases/releases/latest)** for Android and Linux. For macOS and Windows, take [version 0.2.1](https://github.com/plpetkov-tech/JustBeLocal-releases/releases/tag/v0.2.1); see [what works where](#what-works-where).
+**[Download the newest version](https://github.com/plpetkov-tech/JustBeLocal-releases/releases/latest)** for Android, Linux and macOS. For Windows, take [version 0.2.1](https://github.com/plpetkov-tech/JustBeLocal-releases/releases/tag/v0.2.1); see [what works where](#what-works-where).
 
 ![The phone app: notebooks, a printed page with notes on it, and copying to a computer](pictures/phone.png)
 
@@ -28,16 +28,16 @@ You write on Ncode paper. Your phone or your computer receives the ink over Blue
 
 ### What works where
 
-| | Android | Linux | macOS and Windows |
-|---|---|---|---|
-| Newest version | 0.3.0 | 0.3.0 | [0.2.1](https://github.com/plpetkov-tech/JustBeLocal-releases/releases/tag/v0.2.1) |
-| Read, export, rename, handwriting to text | yes | yes | yes |
-| Notes from the phone over Wi-Fi | sends them | yes | yes |
-| Pen connected to the device itself | yes | yes | not yet |
-| Same notes, pen on either device | yes, new | yes, new | not yet |
-| Print paper for the pen | no | yes | macOS only |
+| | Android | Linux | macOS | Windows |
+|---|---|---|---|---|
+| Newest version | 0.3.1 | 0.3.1 | 0.3.1 | [0.2.1](https://github.com/plpetkov-tech/JustBeLocal-releases/releases/tag/v0.2.1) |
+| Read, export, rename, handwriting to text | yes | yes | yes | yes |
+| Notes from the phone over Wi-Fi | sends them | yes | yes | yes |
+| Pen connected to the device itself | yes | yes | yes, new | not yet |
+| Same notes, pen on either device | yes, new | yes, new | yes, new | not yet |
+| Print paper for the pen | no | yes | yes | no |
 
-**What has been tried with real devices:** the pen with a Pixel 9, and the pen with a Linux laptop: writing live, fetching stored pages, connecting again and emptying the pen. **Using one pen in turns with a phone and a computer for the same notes** passes its tests with a simulated pen and phone, but nobody has done it with real ones yet. The macOS and Windows versions pass their tests on GitHub's machines, and nobody has used them on a real computer yet.
+**What has been tried with real devices:** the pen with a Pixel 9, and the pen with a Linux laptop: writing live, fetching stored pages, connecting again and emptying the pen. **Using one pen in turns with a phone and a computer for the same notes** passes its tests with a simulated pen and phone, but nobody has done it with real ones yet. The macOS version passes its tests on a Mac with an M1 chip, but **nobody has connected a real pen to a Mac yet**. The Windows version passes its tests on GitHub's machines, and nobody has used it on a real computer yet.
 
 ## Where your notes live
 
@@ -73,7 +73,7 @@ Two separate sets of notes cannot be joined into one. To put single pages where 
 4. Write on your notebook. The ink appears on the phone while you write.
 5. If you want your notes on a computer too, [install the computer app](#install) and [connect the phone](#wi-fi-sync).
 
-**With a computer and no phone** (Linux for now)
+**With a computer and no phone** (Linux or macOS)
 
 1. [Install the computer app](#install), open it, choose **With this computer** and set a passphrase. **If you lose the passphrase, nobody can recover your notes.**
 2. If your pen is connected to a phone or another app, disconnect it there first. Then turn the pen on.
@@ -170,14 +170,14 @@ Every new version must carry the signature of the release key. Otherwise it is n
 
 For notes that live on the phone. New in 0.3.0, and [not yet tried with real devices](#what-works-where): keep to one of the two for notes that you cannot afford to lose.
 
-1. Install 0.3.0 on both, and [connect the phone](#wi-fi-sync).
+1. Install 0.3.0 or later on both, and [connect the phone](#wi-fi-sync).
 2. On the computer, open the notes that came from the phone, with the passphrase of the phone. They do not say **Kept on this computer**.
 3. Choose **Pen** and click yours. Everything you write now goes to the phone too.
 
 - **The pen talks to one device at a time.** The first one that finds it gets it. The phone looks for it while JustBeLocal is open there, the computer while your notes are open.
 - **Use it here**, on the phone, takes the pen over when the computer has it.
 - **What you write at the computer waits there, encrypted, until the phone has it.** That takes seconds if JustBeLocal is open and unlocked on the phone in the same Wi-Fi. Without the phone near, it waits as long as needed, and the window says how much waits.
-- **The phone needs version 0.3.0 too.** With an older one, the computer shows your notes but takes no ink for them.
+- **The phone needs version 0.3.0 or later too.** With an older one, the computer shows your notes but takes no ink for them.
 - **No phone any more?** **Make notes on this computer** begins with everything that the computer has, also with what still waited for the phone. From then on these are notes of their own.
 
 ### Send or save pages
