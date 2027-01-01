@@ -14,7 +14,7 @@ You write on Ncode paper. Your phone or your computer receives the ink over Blue
 - [Where your notes live](#where-your-notes-live): **read this before you use the pen with two devices**
 - [Start in ten minutes](#start-in-ten-minutes)
 - [Install](#install): [phone](#phone), [Linux](#linux), [macOS](#macos), [Windows](#windows), [updates](#updates)
-- [Use it](#use-it): [write](#write), [what the pen keeps](#what-the-pen-keeps), [one pen, two devices](#one-pen-phone-and-computer), [send pages](#send-or-save-pages), [handwriting to text](#handwriting-to-text), [Wi-Fi sync](#wi-fi-sync), [second copy](#keep-a-second-copy), [print paper](#paper-for-the-pen)
+- [Use it](#use-it): [write](#write), [what the pen keeps](#what-the-pen-keeps), [one pen, two devices](#one-pen-phone-and-computer), [send pages](#send-or-save-pages), [handwriting to text](#handwriting-to-text), [search and sort](#search-and-sort), [Wi-Fi sync](#wi-fi-sync), [second copy](#keep-a-second-copy), [print paper](#paper-for-the-pen)
 - [When something does not work](#when-something-does-not-work)
 - [What it protects, and what it does not](#what-it-protects-and-what-it-does-not)
 
@@ -30,7 +30,7 @@ You write on Ncode paper. Your phone or your computer receives the ink over Blue
 
 | | Android | Linux | macOS | Windows |
 |---|---|---|---|---|
-| Newest version | 0.3.1 | 0.3.1 | 0.3.1 | [0.2.1](https://github.com/plpetkov-tech/JustBeLocal-releases/releases/tag/v0.2.1) |
+| Newest version | 0.4.0 | 0.4.0 | 0.4.0 | [0.2.1](https://github.com/plpetkov-tech/JustBeLocal-releases/releases/tag/v0.2.1) |
 | Read, export, rename, handwriting to text | yes | yes | yes | yes |
 | Notes from the phone over Wi-Fi | sends them | yes | yes | yes |
 | Pen connected to the device itself | yes | yes | yes, new | not yet |
@@ -196,6 +196,16 @@ It reads several languages, also mixed on one page. Check names and numbers: it 
 The device needs 8 GB of memory. **Settings** shows the model, and **Remove** deletes it.
 
 ![Handwriting with its text beside it](pictures/text.png)
+
+### Search and sort
+
+**Search:** the magnifier on the phone, **Find** or `Ctrl F` on the computer. It looks at the names of notebooks, the titles of pages and the text from your handwriting. Capitals and accents do not matter, and several words can stand in any order. Open a result to see the page with the words marked.
+
+A typo is fine too: it still finds the page. Numbers have to match exactly.
+
+It can only look into pages whose handwriting has been read. If some are missing, the search says how many, and **Read them** does all of them one after the other, the newest first. That takes as long as reading each page by itself, so many pages are quicker on the computer. You can stop at any time and go on later. If phone and computer share their notes, both get the texts.
+
+**Sort:** the button above your notebooks changes between **Last edited** and **Name**. It is there as soon as you have two notebooks.
 
 ### Wi-Fi sync
 
